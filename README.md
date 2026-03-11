@@ -1,2 +1,2 @@
-# Xstore
-jasa apk premium dan kebsos
+# bot-wa-gemini
+bot AI
